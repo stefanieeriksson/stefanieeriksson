@@ -28,6 +28,7 @@ Founder & CEO of Build Measure Learn Sweden AB which provides data analytics & e
 🔒 Free, no login, and your grades never leave your browser\
 🌍 In [Swedish](https://meritvarde.nu) and English, with a parents' guide in 7 more languages\
 ⚙️ Plain JavaScript, no framework, built on open data from UHR
+
 -------
 
 ### 🛠 &nbsp;Tech Stack
