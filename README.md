@@ -20,7 +20,11 @@ Founder & CEO of Build Measure Learn Sweden AB which provides data analytics & e
 -------
 
 ### 🛠 Some Things I have Built
-<a href="https://meritvarde.nu/en"><img src="https://meritvarde.nu/share/en.png" width="400" alt="Meritvärde.nu: calculate your meritvärde"/></a>
+<a href="https://meritvarde.nu/en">
+  
+<a href="https://meritvarde.nu/en"><img src="https://meritvarde.nu/icon-96.png" width="24" align="top" alt=""/></a> **[Meritvärde.nu](https://meritvarde.nu/en)** shows Swedish students which university programs their grades could get them into. Fill in your grades and see your merit rating (meritvärde) next to real admission scores from across Sweden.
+  
+  </a>
 
 **[Meritvärde.nu](https://meritvarde.nu/en)** shows Swedish students which university programs their grades could get them into. Fill in your grades and see your merit rating (meritvärde) next to real admission scores from across Sweden.
 
