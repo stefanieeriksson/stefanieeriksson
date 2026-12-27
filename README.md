@@ -23,10 +23,8 @@ Founder & CEO of Build Measure Learn Sweden AB which provides data analytics & e
 <a href="https://meritvarde.nu/en">
   
 <a href="https://meritvarde.nu/en"><img src="https://meritvarde.nu/icon-96.png" width="24" align="top" alt=""/></a> **[Meritvärde.nu](https://meritvarde.nu/en)** shows Swedish students which university programs their grades could get them into. Fill in your grades and see your merit rating (meritvärde) next to real admission scores from across Sweden.
-  
   </a>
 
-**[Meritvärde.nu](https://meritvarde.nu/en)** shows Swedish students which university programs their grades could get them into. Fill in your grades and see your merit rating (meritvärde) next to real admission scores from across Sweden.
 
 🎓 Admission scores for 16 popular programs, from medicine to engineering\
 🔒 Free, no login, and your grades never leave your browser\
