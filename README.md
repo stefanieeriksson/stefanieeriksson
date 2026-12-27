@@ -19,6 +19,17 @@ Founder & CEO of Build Measure Learn Sweden AB which provides data analytics & e
 
 -------
 
+### 🛠 Some Things I have Built
+<a href="https://meritvarde.nu/en"><img src="https://meritvarde.nu/share/en.png" width="400" alt="Meritvärde.nu: calculate your meritvärde"/></a>
+
+**[Meritvärde.nu](https://meritvarde.nu/en)** shows Swedish students which university programs their grades could get them into. Fill in your grades and see your merit rating (meritvärde) next to real admission scores from across Sweden.
+
+🎓 Admission scores for 16 popular programs, from medicine to engineering\
+🔒 Free, no login, and your grades never leave your browser\
+🌍 In [Swedish](https://meritvarde.nu) and English, with a parents' guide in 7 more languages\
+⚙️ Plain JavaScript, no framework, built on open data from UHR
+-------
+
 ### 🛠 &nbsp;Tech Stack
 
 ![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
